@@ -12,32 +12,39 @@
 </head>
 <body>
 
-<div class="fx-status"><span class="fx-dot"></span> SERVIDOR ACTIVO &middot; EL HORNO EN MANOS DE FENIXS ESP &middot; RECLUTAMIENTO ABIERTO</div>
+<canvas id="fx-embers"></canvas>
+<div class="fx-aurora"><span></span><span></span><span></span></div>
+<div class="fx-noise"></div>
 
-<nav class="fx-nav">
-  <a href="index.html" class="fx-logo">
-    <span class="fx-logo-mark" style="background:none;box-shadow:none;">
-      <img src="img/logo.png" alt="Logo de Fenixs ESP" width="44" height="44" style="object-fit:contain;">
-    </span>
-    <span>
-      <div class="fx-logo-name">FENIXS ESP</div>
-      <div class="fx-logo-sub">BANDA DOMINANTE DE PRISIÓN</div>
-    </span>
-  </a>
-  <button class="fx-nav-toggle" aria-label="Abrir menú">&#9776;</button>
-  <div class="fx-navlinks">
-    <a href="index.html" class="fx-navlink">Inicio</a>
-    <a href="about.html" class="fx-navlink">La Banda</a>
-    <a href="rules.html" class="fx-navlink is-active">Reglas</a>
-  </div>
-</nav>
+<div class="fx-page">
 
-<header class="fx-section" style="position:relative;overflow:hidden;padding-top:70px;padding-bottom:20px;text-align:center;">
-  <div class="fx-glow-ember" style="width:480px;height:480px;top:-140px;right:-160px;"></div>
+<div class="fx-status"><span class="fx-dot"></span> SERVIDOR ACTIVO &middot; EL HORNO EN MANOS DE FENIXS ESP &middot; SITIO HECHO POR NATHAN COOPER</div>
+
+<div class="fx-navbar-wrap">
+  <nav class="fx-navbar">
+    <a href="index.html" class="fx-logo">
+      <span class="fx-logo-mark">
+        <img src="img/logo.png" alt="Logo de Fenixs ESP" width="38" height="38" style="object-fit:contain;">
+      </span>
+      <span>
+        <div class="fx-logo-name">FENIXS ESP</div>
+        <div class="fx-logo-sub">BANDA DOMINANTE</div>
+      </span>
+    </a>
+    <button class="fx-nav-toggle" aria-label="Abrir menú">&#9776;</button>
+    <div class="fx-navlinks">
+      <a href="index.html" class="fx-navlink">Inicio</a>
+      <a href="about.html" class="fx-navlink">La Banda</a>
+      <a href="rules.html" class="fx-navlink is-active">Reglas</a>
+    </div>
+  </nav>
+</div>
+
+<header class="fx-hero" style="padding-top:40px;padding-bottom:10px;">
   <div class="fx-container">
     <span class="fx-eyebrow">Lee antes de jugar</span>
-    <h2 class="fx-h1" style="font-size:clamp(56px,11vw,120px);margin-top:22px;">LAS REGLAS</h2>
-    <p class="fx-lead" style="margin:22px auto 0;text-align:center;">Reglas del servidor, etiqueta de rol y el código interno de Fenixs ESP. La ignorancia no es excusa.</p>
+    <h2 class="fx-h1" style="font-size:clamp(52px,10vw,110px);margin-top:20px;">LAS REGLAS</h2>
+    <p class="fx-lead" style="margin:20px auto 0;text-align:center;">Reglas del servidor, etiqueta de rol y el código interno de Fenixs ESP. La ignorancia no es excusa.</p>
   </div>
 </header>
 
@@ -50,100 +57,102 @@
       <a href="#sanctions">Sanciones</a>
     </div>
 
-    <div id="general" class="fx-rule-group">
-      <h3 class="fx-h3">1. Reglas Generales del Servidor</h3>
-      <ul class="fx-rule-list">
-        <li>
-          <span class="fx-rule-num">01</span>
-          <div><strong>Respeta a todos los jugadores.</strong><br><span class="fx-rule-text">Nada de discurso de odio, acoso o discriminación de ningún tipo, dentro o fuera del personaje.</span><span class="fx-severity ban">Baneo</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">02</span>
-          <div><strong>Nada de exploits ni trampas.</strong><br><span class="fx-rule-text">Usar scripts, bugs o glitches para obtener ventaja injusta resulta en baneo inmediato.</span><span class="fx-severity ban">Baneo</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">03</span>
-          <div><strong>Mantén el chat apropiado.</strong><br><span class="fx-rule-text">Nada de spam, publicidad de otros servidores o compartir información personal.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">04</span>
-          <div><strong>Sigue las instrucciones del staff.</strong><br><span class="fx-rule-text">Los moderadores y administradores tienen la última palabra en cualquier disputa dentro del juego.</span><span class="fx-severity low">Bajo</span></div>
-        </li>
-      </ul>
-    </div>
+    <div class="fx-glass" style="padding:34px 30px 10px;">
+      <div id="general" class="fx-rule-group">
+        <h3 class="fx-h3">1. Reglas Generales del Servidor</h3>
+        <ul class="fx-rule-list">
+          <li>
+            <span class="fx-rule-num">01</span>
+            <div><strong>Respeta a todos los jugadores.</strong><br><span class="fx-rule-text">Nada de discurso de odio, acoso o discriminación de ningún tipo, dentro o fuera del personaje.</span><span class="fx-severity ban">Baneo</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">02</span>
+            <div><strong>Nada de exploits ni trampas.</strong><br><span class="fx-rule-text">Usar scripts, bugs o glitches para obtener ventaja injusta resulta en baneo inmediato.</span><span class="fx-severity ban">Baneo</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">03</span>
+            <div><strong>Mantén el chat apropiado.</strong><br><span class="fx-rule-text">Nada de spam, publicidad de otros servidores o compartir información personal.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">04</span>
+            <div><strong>Sigue las instrucciones del staff.</strong><br><span class="fx-rule-text">Los moderadores y administradores tienen la última palabra en cualquier disputa dentro del juego.</span><span class="fx-severity low">Bajo</span></div>
+          </li>
+        </ul>
+      </div>
 
-    <div id="roleplay" class="fx-rule-group">
-      <h3 class="fx-h3">2. Reglas de Rol</h3>
-      <ul class="fx-rule-list">
-        <li>
-          <span class="fx-rule-num">01</span>
-          <div><strong>Nada de RDM (Random Death Match).</strong><br><span class="fx-rule-text">Necesitas una razón de rol válida antes de atacar o "matar" a otro jugador.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">02</span>
-          <div><strong>Nada de metagaming.</strong><br><span class="fx-rule-text">No uses información que aprendiste fuera del rol (Discord, streams) dentro del juego.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">03</span>
-          <div><strong>Nada de powergaming.</strong><br><span class="fx-rule-text">No fuerces resultados sobre los personajes de otros jugadores sin darles oportunidad de reaccionar.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">04</span>
-          <div><strong>Mantente en personaje.</strong><br><span class="fx-rule-text">Deja las conversaciones fuera de personaje solo para los chats designados. Sal del personaje brevemente y con educación si es necesario.</span><span class="fx-severity low">Bajo</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">05</span>
-          <div><strong>Comportamiento de prisión realista.</strong><br><span class="fx-rule-text">Fugas, peleas y contrabando deben seguir un rol creíble, no solo caos "por diversión".</span><span class="fx-severity low">Bajo</span></div>
-        </li>
-      </ul>
-    </div>
+      <div id="roleplay" class="fx-rule-group">
+        <h3 class="fx-h3">2. Reglas de Rol</h3>
+        <ul class="fx-rule-list">
+          <li>
+            <span class="fx-rule-num">01</span>
+            <div><strong>Nada de RDM (Random Death Match).</strong><br><span class="fx-rule-text">Necesitas una razón de rol válida antes de atacar o "matar" a otro jugador.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">02</span>
+            <div><strong>Nada de metagaming.</strong><br><span class="fx-rule-text">No uses información que aprendiste fuera del rol (Discord, streams) dentro del juego.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">03</span>
+            <div><strong>Nada de powergaming.</strong><br><span class="fx-rule-text">No fuerces resultados sobre los personajes de otros jugadores sin darles oportunidad de reaccionar.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">04</span>
+            <div><strong>Mantente en personaje.</strong><br><span class="fx-rule-text">Deja las conversaciones fuera de personaje solo para los chats designados. Sal del personaje brevemente y con educación si es necesario.</span><span class="fx-severity low">Bajo</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">05</span>
+            <div><strong>Comportamiento de prisión realista.</strong><br><span class="fx-rule-text">Fugas, peleas y contrabando deben seguir un rol creíble, no solo caos "por diversión".</span><span class="fx-severity low">Bajo</span></div>
+          </li>
+        </ul>
+      </div>
 
-    <div id="gang" class="fx-rule-group">
-      <h3 class="fx-h3">3. Fenixs ESP — Código de la Banda</h3>
-      <ul class="fx-rule-list">
-        <li>
-          <span class="fx-rule-num">01</span>
-          <div><strong>Nunca te dobles.</strong><br><span class="fx-rule-text">Retroceder de una pelea sin orden de un Teniente se trata como traición.</span><span class="fx-severity ban">Expulsión</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">02</span>
-          <div><strong>El Horno no se comparte.</strong><br><span class="fx-rule-text">Ninguna banda rival consigue un punto de apoyo en nuestro territorio, nunca, por ningún motivo.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">03</span>
-          <div><strong>Respeta la cadena de mando.</strong><br><span class="fx-rule-text">Recluta y Asociado responden ante un Soldado, los Soldados responden ante un Teniente, los Tenientes responden ante el Subjefe, y el Subjefe responde ante el Jefe. No te saltes rangos.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">04</span>
-          <div><strong>Nada de alianzas no autorizadas.</strong><br><span class="fx-rule-text">Solo el Jefe o un Subjefe pueden negociar treguas con otras bandas — y rara vez ocurre.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">05</span>
-          <div><strong>Gánate tu rango.</strong><br><span class="fx-rule-text">Los ascensos los concede el Jefe o un Subjefe según la lealtad y los resultados demostrados — nunca autodeclarado.</span><span class="fx-severity low">Bajo</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">06</span>
-          <div><strong>Silencio con los de fuera.</strong><br><span class="fx-rule-text">Los planes de la banda y la identidad de los miembros nunca se comparten con bandas rivales, guardias o desconocidos.</span><span class="fx-severity high">Alto</span></div>
-        </li>
-      </ul>
-    </div>
+      <div id="gang" class="fx-rule-group">
+        <h3 class="fx-h3">3. Fenixs ESP — Código de la Banda</h3>
+        <ul class="fx-rule-list">
+          <li>
+            <span class="fx-rule-num">01</span>
+            <div><strong>Nunca te dobles.</strong><br><span class="fx-rule-text">Retroceder de una pelea sin orden de un Teniente se trata como traición.</span><span class="fx-severity ban">Expulsión</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">02</span>
+            <div><strong>El Horno no se comparte.</strong><br><span class="fx-rule-text">Ninguna banda rival consigue un punto de apoyo en nuestro territorio, nunca, por ningún motivo.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">03</span>
+            <div><strong>Respeta la cadena de mando.</strong><br><span class="fx-rule-text">Recluta y Asociado responden ante un Soldado, los Soldados responden ante un Teniente, los Tenientes responden ante el Subjefe, y el Subjefe responde ante el Jefe. No te saltes rangos.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">04</span>
+            <div><strong>Nada de alianzas no autorizadas.</strong><br><span class="fx-rule-text">Solo el Jefe o un Subjefe pueden negociar treguas con otras bandas — y rara vez ocurre.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">05</span>
+            <div><strong>Gánate tu rango.</strong><br><span class="fx-rule-text">Los ascensos los concede el Jefe o un Subjefe según la lealtad y los resultados demostrados — nunca autodeclarado.</span><span class="fx-severity low">Bajo</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">06</span>
+            <div><strong>Silencio con los de fuera.</strong><br><span class="fx-rule-text">Los planes de la banda y la identidad de los miembros nunca se comparten con bandas rivales, guardias o desconocidos.</span><span class="fx-severity high">Alto</span></div>
+          </li>
+        </ul>
+      </div>
 
-    <div id="sanctions" class="fx-rule-group">
-      <h3 class="fx-h3">4. Sanciones</h3>
-      <ul class="fx-rule-list">
-        <li>
-          <span class="fx-rule-num">&middot;</span>
-          <div><strong>Bajo</strong><br><span class="fx-rule-text">Advertencia verbal de un Soldado o superior. La segunda infracción escala.</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">&middot;</span>
-          <div><strong>Alto</strong><br><span class="fx-rule-text">Descenso temporal de rango o suspensión de actividades de la banda.</span></div>
-        </li>
-        <li>
-          <span class="fx-rule-num">&middot;</span>
-          <div><strong>Baneo / Expulsión</strong><br><span class="fx-rule-text">Expulsión permanente del servidor o de la banda, decidida por el staff o el Jefe.</span></div>
-        </li>
-      </ul>
+      <div id="sanctions" class="fx-rule-group">
+        <h3 class="fx-h3">4. Sanciones</h3>
+        <ul class="fx-rule-list">
+          <li>
+            <span class="fx-rule-num">&middot;</span>
+            <div><strong>Bajo</strong><br><span class="fx-rule-text">Advertencia verbal de un Soldado o superior. La segunda infracción escala.</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">&middot;</span>
+            <div><strong>Alto</strong><br><span class="fx-rule-text">Descenso temporal de rango o suspensión de actividades de la banda.</span></div>
+          </li>
+          <li>
+            <span class="fx-rule-num">&middot;</span>
+            <div><strong>Baneo / Expulsión</strong><br><span class="fx-rule-text">Expulsión permanente del servidor o de la banda, decidida por el staff o el Jefe.</span></div>
+          </li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -161,9 +170,13 @@
 <footer class="fx-footer">
   <div class="fx-footer-name">FENIXS ESP</div>
   <div class="fx-footer-tagline">Sitio de fans para la banda de rol Fenixs ESP en Roblox.</div>
+  <div class="fx-footer-credit">Sitio hecho por Nathan Cooper</div>
   <p class="fx-footer-disclaimer">Proyecto de fans no oficial hecho por y para la comunidad. No afiliado a Roblox Corporation. Todo el lore, las reglas y los rangos son ficticios, pensados para uso dentro del rol en el juego.</p>
 </footer>
 
+</div>
+
+<script src="js/embers.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

@@ -12,39 +12,46 @@
 </head>
 <body>
 
-<div class="fx-status"><span class="fx-dot"></span> SERVIDOR ACTIVO &middot; EL HORNO EN MANOS DE FENIXS ESP &middot; RECLUTAMIENTO ABIERTO</div>
+<canvas id="fx-embers"></canvas>
+<div class="fx-aurora"><span></span><span></span><span></span></div>
+<div class="fx-noise"></div>
 
-<nav class="fx-nav">
-  <a href="index.html" class="fx-logo">
-    <span class="fx-logo-mark" style="background:none;box-shadow:none;">
-      <img src="img/logo.png" alt="Logo de Fenixs ESP" width="44" height="44" style="object-fit:contain;">
-    </span>
-    <span>
-      <div class="fx-logo-name">FENIXS ESP</div>
-      <div class="fx-logo-sub">BANDA DOMINANTE DE PRISIÓN</div>
-    </span>
-  </a>
-  <button class="fx-nav-toggle" aria-label="Abrir menú">&#9776;</button>
-  <div class="fx-navlinks">
-    <a href="index.html" class="fx-navlink">Inicio</a>
-    <a href="about.html" class="fx-navlink is-active">La Banda</a>
-    <a href="rules.html" class="fx-navlink">Reglas</a>
-  </div>
-</nav>
+<div class="fx-page">
 
-<header class="fx-section" style="position:relative;overflow:hidden;padding-top:70px;padding-bottom:20px;text-align:center;">
-  <div class="fx-glow-red" style="width:480px;height:480px;top:-140px;left:-160px;"></div>
+<div class="fx-status"><span class="fx-dot"></span> SERVIDOR ACTIVO &middot; EL HORNO EN MANOS DE FENIXS ESP &middot; SITIO HECHO POR NATHAN COOPER</div>
+
+<div class="fx-navbar-wrap">
+  <nav class="fx-navbar">
+    <a href="index.html" class="fx-logo">
+      <span class="fx-logo-mark">
+        <img src="img/logo.png" alt="Logo de Fenixs ESP" width="38" height="38" style="object-fit:contain;">
+      </span>
+      <span>
+        <div class="fx-logo-name">FENIXS ESP</div>
+        <div class="fx-logo-sub">BANDA DOMINANTE</div>
+      </span>
+    </a>
+    <button class="fx-nav-toggle" aria-label="Abrir menú">&#9776;</button>
+    <div class="fx-navlinks">
+      <a href="index.html" class="fx-navlink">Inicio</a>
+      <a href="about.html" class="fx-navlink is-active">La Banda</a>
+      <a href="rules.html" class="fx-navlink">Reglas</a>
+    </div>
+  </nav>
+</div>
+
+<header class="fx-hero" style="padding-top:40px;padding-bottom:10px;">
   <div class="fx-container">
     <span class="fx-eyebrow">Historia y Estructura</span>
-    <h2 class="fx-h1" style="font-size:clamp(48px,10vw,110px);margin-top:22px;">RENACER DE<br>LAS CENIZAS</h2>
-    <p class="fx-lead" style="margin:22px auto 0;text-align:center;">Historia, jerarquía y territorio de Fenixs ESP dentro del bloque.</p>
+    <h2 class="fx-h1" style="font-size:clamp(46px,9vw,100px);margin-top:20px;">RENACER DE<br>LAS CENIZAS</h2>
+    <p class="fx-lead" style="margin:20px auto 0;text-align:center;">Historia, jerarquía y territorio de Fenixs ESP dentro del bloque.</p>
   </div>
 </header>
 
 <section class="fx-section reveal">
   <div class="fx-container">
     <div class="fx-section-tag"><span>HISTORIA</span><div class="fx-rule"></div></div>
-    <h2 class="fx-h2" style="margin-bottom:36px;">Cómo empezó todo</h2>
+    <h2 class="fx-h2" style="margin-bottom:32px;">Cómo empezó todo</h2>
     <div class="fx-timeline">
       <div class="fx-timeline-item">
         <h4>Antes del fuego</h4>
@@ -70,54 +77,54 @@
   <div class="fx-container">
     <div class="fx-section-tag is-red"><span>JERARQUÍA</span><div class="fx-rule"></div></div>
     <h2 class="fx-h2" style="margin-bottom:10px;">Rangos de Fenixs ESP</h2>
-    <p class="fx-body" style="max-width:640px;margin-bottom:34px;font-size:15.5px;">Cada rango se gana, no se pide. Nada se regala — hay que demostrar que no te vas a doblar bajo presión.</p>
+    <p class="fx-body" style="max-width:640px;margin-bottom:30px;font-size:15.5px;">Cada rango se gana, no se pide. Nada se regala — hay que demostrar que no te vas a doblar bajo presión.</p>
 
-    <div style="display:flex;flex-direction:column;gap:14px;">
-      <div class="fx-rank is-red">
-        <div class="fx-rank-num">06</div>
-        <div>
-          <div class="fx-rank-role">Liderazgo</div>
-          <div class="fx-rank-name">Jefe</div>
+    <div class="fx-ladder">
+      <div class="fx-ladder-item is-red">
+        <div class="fx-ladder-node">06</div>
+        <div class="fx-ladder-card">
+          <div class="fx-ladder-role">Liderazgo</div>
+          <div class="fx-ladder-name">Jefe</div>
           <p class="fx-body" style="margin-top:6px;">El líder de la banda. Decide alianzas, disputas de territorio y quién entra o sale de Fenixs ESP. Su palabra es definitiva.</p>
         </div>
       </div>
-      <div class="fx-rank is-red">
-        <div class="fx-rank-num">05</div>
-        <div>
-          <div class="fx-rank-role">Mano derecha</div>
-          <div class="fx-rank-name">Subjefe</div>
+      <div class="fx-ladder-item is-red">
+        <div class="fx-ladder-node">05</div>
+        <div class="fx-ladder-card">
+          <div class="fx-ladder-role">Mano derecha</div>
+          <div class="fx-ladder-name">Subjefe</div>
           <p class="fx-body" style="margin-top:6px;">Segundo al mando. Organiza al resto de la banda, asigna tareas y habla en nombre del Jefe cuando no está disponible.</p>
         </div>
       </div>
-      <div class="fx-rank">
-        <div class="fx-rank-num">04</div>
-        <div>
-          <div class="fx-rank-role">Oficial</div>
-          <div class="fx-rank-name">Teniente</div>
+      <div class="fx-ladder-item">
+        <div class="fx-ladder-node">04</div>
+        <div class="fx-ladder-card">
+          <div class="fx-ladder-role">Oficial</div>
+          <div class="fx-ladder-name">Teniente</div>
           <p class="fx-body" style="margin-top:6px;">Dirige una célula dentro de la banda. Supervisa a los Soldados, resuelve conflictos sobre el terreno y responde directamente al Subjefe.</p>
         </div>
       </div>
-      <div class="fx-rank">
-        <div class="fx-rank-num">03</div>
-        <div>
-          <div class="fx-rank-role">Veterano</div>
-          <div class="fx-rank-name">Soldado</div>
+      <div class="fx-ladder-item">
+        <div class="fx-ladder-node">03</div>
+        <div class="fx-ladder-card">
+          <div class="fx-ladder-role">Veterano</div>
+          <div class="fx-ladder-name">Soldado</div>
           <p class="fx-body" style="margin-top:6px;">Miembro de confianza encargado de vigilar el territorio, entrenar reclutas y ejecutar las órdenes del Teniente.</p>
         </div>
       </div>
-      <div class="fx-rank">
-        <div class="fx-rank-num">02</div>
-        <div>
-          <div class="fx-rank-role">Lealtad probada</div>
-          <div class="fx-rank-name">Asociado</div>
+      <div class="fx-ladder-item">
+        <div class="fx-ladder-node">02</div>
+        <div class="fx-ladder-card">
+          <div class="fx-ladder-role">Lealtad probada</div>
+          <div class="fx-ladder-name">Asociado</div>
           <p class="fx-body" style="margin-top:6px;">Ha superado la prueba de ingreso y se ha ganado una confianza básica, pero sigue bajo vigilancia antes de convertirse en Soldado de pleno derecho.</p>
         </div>
       </div>
-      <div class="fx-rank">
-        <div class="fx-rank-num">01</div>
-        <div>
-          <div class="fx-rank-role">Recién llegado</div>
-          <div class="fx-rank-name">Recluta</div>
+      <div class="fx-ladder-item">
+        <div class="fx-ladder-node">01</div>
+        <div class="fx-ladder-card">
+          <div class="fx-ladder-role">Recién llegado</div>
+          <div class="fx-ladder-name">Recluta</div>
           <p class="fx-body" style="margin-top:6px;">Acaba de entrar. Debe demostrar lealtad y aprender las reglas antes de ganarse un lugar permanente en la banda.</p>
         </div>
       </div>
@@ -128,13 +135,12 @@
 <section class="fx-section reveal">
   <div class="fx-container">
     <div class="fx-section-tag"><span>TERRITORIO</span><div class="fx-rule"></div></div>
-    <h2 class="fx-h2" style="margin-bottom:30px;">Lo que es nuestro</h2>
-    <div class="fx-terr-grid">
-      <div class="fx-terr is-ember">
-        <span class="fx-terr-emoji">&#128293;</span>
-        <h3 class="fx-h3" style="margin-top:18px;">El Horno</h3>
-        <p class="fx-body" style="margin-top:10px;">Nuestro territorio es El Horno — la vieja ala del incinerador donde la banda estuvo a punto de ser aniquilada y de donde resurgió. Cada rincón le pertenece ahora a Fenixs ESP, y no está en discusión.</p>
-      </div>
+    <h2 class="fx-h2" style="margin-bottom:26px;">Lo que es nuestro</h2>
+    <div class="fx-spotlight">
+      <img src="img/logo-large.png" alt="" class="fx-spotlight-mark">
+      <span class="fx-terr-emoji">&#128293;</span>
+      <h3 class="fx-h3" style="margin-top:18px;">El Horno</h3>
+      <p class="fx-body" style="margin-top:10px;max-width:600px;margin-left:auto;margin-right:auto;">Nuestro territorio es El Horno — la vieja ala del incinerador donde la banda estuvo a punto de ser aniquilada y de donde resurgió. Cada rincón le pertenece ahora a Fenixs ESP, y no está en discusión.</p>
     </div>
   </div>
 </section>
@@ -152,9 +158,13 @@
 <footer class="fx-footer">
   <div class="fx-footer-name">FENIXS ESP</div>
   <div class="fx-footer-tagline">Sitio de fans para la banda de rol Fenixs ESP en Roblox.</div>
+  <div class="fx-footer-credit">Sitio hecho por Nathan Cooper</div>
   <p class="fx-footer-disclaimer">Proyecto de fans no oficial hecho por y para la comunidad. No afiliado a Roblox Corporation. Todo el lore, las reglas y los rangos son ficticios, pensados para uso dentro del rol en el juego.</p>
 </footer>
 
+</div>
+
+<script src="js/embers.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

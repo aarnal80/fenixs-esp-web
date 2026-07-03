@@ -12,35 +12,41 @@
 </head>
 <body>
 
-<div class="fx-status"><span class="fx-dot"></span> SERVIDOR ACTIVO &middot; EL HORNO EN MANOS DE FENIXS ESP &middot; RECLUTAMIENTO ABIERTO</div>
+<canvas id="fx-embers"></canvas>
+<div class="fx-aurora"><span></span><span></span><span></span></div>
+<div class="fx-noise"></div>
 
-<nav class="fx-nav">
-  <a href="index.html" class="fx-logo">
-    <span class="fx-logo-mark" style="background:none;box-shadow:none;">
-      <img src="img/logo.png" alt="Logo de Fenixs ESP" width="44" height="44" style="object-fit:contain;">
-    </span>
-    <span>
-      <div class="fx-logo-name">FENIXS ESP</div>
-      <div class="fx-logo-sub">BANDA DOMINANTE DE PRISIÓN</div>
-    </span>
-  </a>
-  <button class="fx-nav-toggle" aria-label="Abrir menú">&#9776;</button>
-  <div class="fx-navlinks">
-    <a href="index.html" class="fx-navlink is-active">Inicio</a>
-    <a href="about.html" class="fx-navlink">La Banda</a>
-    <a href="rules.html" class="fx-navlink">Reglas</a>
-  </div>
-</nav>
+<div class="fx-page">
 
-<header class="fx-section" style="position:relative;overflow:hidden;padding-top:70px;text-align:center;">
-  <div class="fx-glow-red" style="width:560px;height:560px;top:-160px;left:-200px;"></div>
-  <div class="fx-glow-ember" style="width:560px;height:560px;top:20px;right:-220px;"></div>
+<div class="fx-status"><span class="fx-dot"></span> SERVIDOR ACTIVO &middot; EL HORNO EN MANOS DE FENIXS ESP &middot; SITIO HECHO POR NATHAN COOPER</div>
+
+<div class="fx-navbar-wrap">
+  <nav class="fx-navbar">
+    <a href="index.html" class="fx-logo">
+      <span class="fx-logo-mark">
+        <img src="img/logo.png" alt="Logo de Fenixs ESP" width="38" height="38" style="object-fit:contain;">
+      </span>
+      <span>
+        <div class="fx-logo-name">FENIXS ESP</div>
+        <div class="fx-logo-sub">BANDA DOMINANTE</div>
+      </span>
+    </a>
+    <button class="fx-nav-toggle" aria-label="Abrir menú">&#9776;</button>
+    <div class="fx-navlinks">
+      <a href="index.html" class="fx-navlink is-active">Inicio</a>
+      <a href="about.html" class="fx-navlink">La Banda</a>
+      <a href="rules.html" class="fx-navlink">Reglas</a>
+    </div>
+  </nav>
+</div>
+
+<header class="fx-hero">
+  <img src="img/logo-large.png" alt="" class="fx-hero-watermark">
   <div class="fx-container">
-    <img src="img/logo-large.png" alt="Logo de Fenixs ESP" width="200" height="200" style="margin:0 auto 18px;display:block;filter:drop-shadow(0 20px 50px rgba(224,20,44,0.4));">
     <span class="fx-eyebrow">El Horno &middot; Fenixs ESP</span>
     <h1 class="fx-h1">FENIXS<br>ESP</h1>
     <p class="fx-lead" style="margin:28px auto 0;text-align:center;">Nos quemaron una vez. Nunca más. Fenixs ESP no pide territorio: lo toma, y no lo devuelve.</p>
-    <div class="fx-btn-row" style="justify-content:center;margin-top:34px;">
+    <div class="fx-btn-row" style="margin-top:34px;">
       <a href="about.html" class="fx-btn">Conoce la banda</a>
       <a href="rules.html" class="fx-btn-ghost">Lee las reglas</a>
     </div>
@@ -51,43 +57,30 @@
   <div class="fx-container">
     <div class="fx-section-tag"><span>QUIÉNES SOMOS</span><div class="fx-rule"></div></div>
     <h2 class="fx-h2" style="margin-bottom:14px;">La banda que no se queda en el suelo</h2>
-    <p class="fx-body" style="max-width:640px;margin-bottom:36px;font-size:15.5px;">Fenixs ESP fue destrozada una vez por una purga rival y dada por muerta en la vieja ala del incinerador. Volvió más fuerte, más despiadada e imposible de apagar para siempre. Hoy, ninguna banda del bloque reta a Fenixs ESP dos veces.</p>
-    <div class="fx-grid">
-      <div class="fx-cell">
-        <span class="fx-num">01 / DOMINIO</span>
-        <h3 class="fx-h3" style="margin-top:16px;">Control total</h3>
+    <p class="fx-body" style="max-width:640px;margin-bottom:30px;font-size:15.5px;">Fenixs ESP fue destrozada una vez por una purga rival y dada por muerta en la vieja ala del incinerador. Volvió más fuerte, más despiadada e imposible de apagar para siempre. Hoy, ninguna banda del bloque reta a Fenixs ESP dos veces.</p>
+    <div class="fx-bento">
+      <div class="fx-glass b4">
+        <span class="fx-tag">01 / DOMINIO</span>
+        <h3 class="fx-h3" style="margin-top:14px;">Control total</h3>
         <p class="fx-body" style="margin-top:10px;">Fenixs ESP no comparte territorio. Lo que controlamos, todos los demás lo evitan.</p>
       </div>
-      <div class="fx-cell is-red">
-        <span class="fx-num">02 / RENACER</span>
-        <h3 class="fx-h3" style="margin-top:16px;">Imposible de matar</h3>
-        <p class="fx-body" style="margin-top:10px;">Cada vez que derriban a esta banda, vuelve más grande. Ese es el sentido del nombre.</p>
+      <div class="fx-glass is-red b2">
+        <span class="fx-tag">02 / RENACER</span>
+        <h3 class="fx-h3" style="margin-top:14px;">Imposible de matar</h3>
+        <p class="fx-body" style="margin-top:10px;">Cada vez que la derriban, vuelve más grande.</p>
       </div>
-      <div class="fx-cell">
-        <span class="fx-num">03 / MIEDO</span>
-        <h3 class="fx-h3" style="margin-top:16px;">Respeto por la fuerza</h3>
-        <p class="fx-body" style="margin-top:10px;">Otras bandas negocian. Fenixs ESP no lo necesita.</p>
+      <div class="fx-glass is-red b2">
+        <span class="fx-tag">03 / MIEDO</span>
+        <h3 class="fx-h3" style="margin-top:14px;">Respeto por la fuerza</h3>
+        <p class="fx-body" style="margin-top:10px;">Otras bandas negocian. Nosotros no lo necesitamos.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="fx-section tight reveal">
-  <div class="fx-container">
-    <div class="fx-section-tag is-red"><span>POR NÚMEROS</span><div class="fx-rule"></div></div>
-    <h2 class="fx-h2" style="margin-bottom:30px;">Fenixs ESP en el bloque</h2>
-    <div class="fx-grid">
-      <div class="fx-cell" style="text-align:center;">
-        <span class="fx-num" style="font-family:var(--fx-font-display);font-size:40px;background:var(--fx-grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;">6</span>
-        <p class="fx-body" style="margin-top:8px;">Rangos internos, de Recluta a Jefe</p>
-      </div>
-      <div class="fx-cell is-red" style="text-align:center;">
-        <span class="fx-num" style="font-family:var(--fx-font-display);font-size:40px;background:var(--fx-grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;">1</span>
-        <p class="fx-body" style="margin-top:8px;">Territorio bajo control total &mdash; El Horno</p>
-      </div>
-      <div class="fx-cell" style="text-align:center;">
-        <span class="fx-num" style="font-family:var(--fx-font-display);font-size:40px;background:var(--fx-grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;">0</span>
-        <p class="fx-body" style="margin-top:8px;">Bandas rivales que siguen en pie en El Horno</p>
+      <div class="fx-glass b4">
+        <span class="fx-tag">POR NÚMEROS</span>
+        <div style="display:flex;gap:34px;margin-top:14px;flex-wrap:wrap;">
+          <div><span class="fx-stat">6</span><p class="fx-body" style="margin-top:4px;">rangos, de Recluta a Jefe</p></div>
+          <div><span class="fx-stat">1</span><p class="fx-body" style="margin-top:4px;">territorio bajo control &mdash; El Horno</p></div>
+          <div><span class="fx-stat">0</span><p class="fx-body" style="margin-top:4px;">bandas rivales en pie allí</p></div>
+        </div>
       </div>
     </div>
   </div>
@@ -106,9 +99,13 @@
 <footer class="fx-footer">
   <div class="fx-footer-name">FENIXS ESP</div>
   <div class="fx-footer-tagline">Sitio de fans para la banda de rol Fenixs ESP en Roblox.</div>
+  <div class="fx-footer-credit">Sitio hecho por Nathan Cooper</div>
   <p class="fx-footer-disclaimer">Proyecto de fans no oficial hecho por y para la comunidad. No afiliado a Roblox Corporation. Todo el lore, las reglas y los rangos son ficticios, pensados para uso dentro del rol en el juego.</p>
 </footer>
 
+</div>
+
+<script src="js/embers.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
